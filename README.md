@@ -96,6 +96,22 @@ Puedes explorar mis repositorios, proyectos y evolución en desarrollo de softwa
 
 ---
 
+## 📫 Conecta conmigo
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/yaquelinerestrepo/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:yaquelinerestrepomuneradev@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
 <div align="center">
 
 ### ✨ Aprendiendo, construyendo y creciendo un proyecto a la vez.
